@@ -70,17 +70,23 @@ starts paused.
 | Base | `FlasetDeals` | [`0x0Aed92C2AAc63e8dd1f325a0Ca3EbE78cceb0F58`](https://basescan.org/address/0x0Aed92C2AAc63e8dd1f325a0Ca3EbE78cceb0F58) | [Exact match](https://repo.sourcify.dev/8453/0x0Aed92C2AAc63e8dd1f325a0Ca3EbE78cceb0F58) |
 | BNB Chain | `FlasetDeals` | [`0x0Aed92C2AAc63e8dd1f325a0Ca3EbE78cceb0F58`](https://bscscan.com/address/0x0Aed92C2AAc63e8dd1f325a0Ca3EbE78cceb0F58) | [Exact match](https://repo.sourcify.dev/56/0x0Aed92C2AAc63e8dd1f325a0Ca3EbE78cceb0F58) |
 | Ethereum | `FlasetDeals` | [`0x0Aed92C2AAc63e8dd1f325a0Ca3EbE78cceb0F58`](https://etherscan.io/address/0x0Aed92C2AAc63e8dd1f325a0Ca3EbE78cceb0F58) | [Exact match](https://repo.sourcify.dev/1/0x0Aed92C2AAc63e8dd1f325a0Ca3EbE78cceb0F58) |
+| Elysium | `FlasetDeals` | [`0xb535ec8A86633502Dc8a8415FD7a3f2Eda1b2Cdd`](https://elysium.kinetiq.xyz/address/0xb535ec8A86633502Dc8a8415FD7a3f2Eda1b2Cdd) | — |
 | Robinhood Chain | `FlasetRegistry` | [`0xb41a45AEE32806061DDe1341249170BE3559FB8c`](https://robin.etherscan.io/address/0xb41a45AEE32806061DDe1341249170BE3559FB8c#code) | [Exact match](https://repo.sourcify.dev/4663/0xb41a45AEE32806061DDe1341249170BE3559FB8c) |
 | Base | `FlasetRegistry` | [`0x8fbB95d5c5f4612B4E8376133508F47BB875Af2A`](https://basescan.org/address/0x8fbB95d5c5f4612B4E8376133508F47BB875Af2A#code) | [Exact match](https://repo.sourcify.dev/8453/0x8fbB95d5c5f4612B4E8376133508F47BB875Af2A) |
 | BNB Chain | `FlasetRegistry` | [`0x8fbB95d5c5f4612B4E8376133508F47BB875Af2A`](https://bscscan.com/address/0x8fbB95d5c5f4612B4E8376133508F47BB875Af2A#code) | [Exact match](https://repo.sourcify.dev/56/0x8fbB95d5c5f4612B4E8376133508F47BB875Af2A) |
 | Ethereum | `FlasetRegistry` | [`0x8fbB95d5c5f4612B4E8376133508F47BB875Af2A`](https://etherscan.io/address/0x8fbB95d5c5f4612B4E8376133508F47BB875Af2A#code) | [Exact match](https://repo.sourcify.dev/1/0x8fbB95d5c5f4612B4E8376133508F47BB875Af2A) |
+| Elysium | `FlasetRegistry` | [`0x8fbB95d5c5f4612B4E8376133508F47BB875Af2A`](https://elysium.kinetiq.xyz/address/0x8fbB95d5c5f4612B4E8376133508F47BB875Af2A) | — |
+
+Sablier has no Lockup of its own on Elysium. `FlasetDeals` there uses a Lockup built from Sablier's code and deployed by
+Flaset, at [`0x6A9C161ead16aFA086e69Caa16C25c777ec4A4E2`](https://elysium.kinetiq.xyz/address/0x6A9C161ead16aFA086e69Caa16C25c777ec4A4E2).
 
 ## Verification
 
 Every file in `src/` and `lib/` that these contracts compile from is identical to the source verified on
-[Sourcify](https://sourcify.dev), apart from the licence line at the top of each file in `src/`. Every deployment is
-an exact match there, for both the creation and the runtime code. The explorers show an exact match too, except for
-`FlasetDeals` on Base, BNB Chain and Ethereum, which is verified on Sourcify only.
+[Sourcify](https://sourcify.dev), apart from the licence line at the top of each file in `src/`. Every deployment on
+Robinhood Chain, Base, BNB Chain and Ethereum is an exact match there, for both the creation and the runtime code. The
+explorers show an exact match too, except for `FlasetDeals` on Base, BNB Chain and Ethereum, which is verified on
+Sourcify only. The two Elysium deployments are not verified.
 
 A `forge build` here compiles to the deployed code apart from the metadata hash at its end, because the deploy build
 listed more remappings in its settings.
